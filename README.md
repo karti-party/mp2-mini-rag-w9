@@ -37,5 +37,6 @@ python mp2_rag.py validate | tee mp2_validation.txt   # predefined + learner que
 | `corpus/` | The five story summaries (supplied with the course) |
 | `data/predefined_questions.jsonl` | The two predefined validation questions |
 | `data/learner_questions.jsonl` | My three questions |
-| `mp2_validation.txt` | Output of `python mp2_rag.py validate` |
+| `mp2_validation.txt` | Output of `python mp2_rag.py validate` (final version) |
+| `mp2_validation_baseline.txt` | Same command on the earlier baseline chunking (predefined questions only) |
 | `mp2_reflection.md` | Reflection |
