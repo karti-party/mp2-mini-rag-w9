@@ -21,7 +21,7 @@ Four chunking setups were run against the same two predefined questions (q1, q2)
 | C, final run (saved as `mp2_validation.txt`) | 2 | 5 | 3 | 1 | 4 | 5/5 (total 15/22) |
 | D | 0 | 4 | 3 | 1 | 3 | 5/5 (total 11/22) |
 
-Note: after checking the actual retrieval, I found that on D the 0/5 is inaccurate.
+Note: after checking the actual retrieval, I found that on D the 0/5 for q1 is inaccurate: the correct chunk (The Identity of the Assistant) was retrieved and the model misread it (see Notes below). Read as 1/5, D totals 12/22.
 
 ## Sections retrieved (from `ask` sessions)
 
