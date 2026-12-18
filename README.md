@@ -39,4 +39,5 @@ python mp2_rag.py validate | tee mp2_validation.txt   # predefined + learner que
 | `data/learner_questions.jsonl` | My three questions |
 | `mp2_validation.txt` | Output of `python mp2_rag.py validate` (final version) |
 | `mp2_validation_baseline.txt` | Same command on the earlier baseline chunking (predefined questions only) |
+| `mp2_experiments.md` | Reference table of the four chunking runs |
 | `mp2_reflection.md` | Reflection |
