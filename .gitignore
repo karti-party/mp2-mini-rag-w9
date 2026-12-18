@@ -1,0 +1,4 @@
+.env
+.venv/
+qdrant_local/
+__pycache__/
